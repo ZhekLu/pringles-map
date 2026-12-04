@@ -225,7 +225,7 @@ test("empty collections and shared classics alone start no regional progress", (
 test("a Europe-only flavour starts Europe and includes shared classics in its progress", () => {
   // Original + Emmental. The 40 available flavours include other collections.
   assert.deepEqual(regionalCounts(tastedEntries(1, 28)), [
-    { region: "europe", tasted: 2, total: 40, percent: 5 },
+    { region: "europe", tasted: 2, total: 39, percent: 5 },
   ]);
 });
 test("availability determines the region regardless of the collection label", () => {
@@ -233,17 +233,17 @@ test("availability determines the region regardless of the collection label", ()
   // The UK + EU flavour is counted once, and each can start the same region.
   for (const id of [14, 15, 49]) {
     assert.deepEqual(regionalCounts(tastedEntries(id)), [
-      { region: "europe", tasted: 1, total: 40, percent: 3 },
+      { region: "europe", tasted: 1, total: 39, percent: 3 },
     ]);
   }
   assert.deepEqual(regionalCounts(tastedEntries(1, 14, 15, 49)), [
-    { region: "europe", tasted: 4, total: 40, percent: 10 },
+    { region: "europe", tasted: 4, total: 39, percent: 10 },
   ]);
 });
 test("shared classics contribute to every started region without starting the rest", () => {
   // Original + Emmental + Texas BBQ Brisket + Hi! CHEESE!.
   assert.deepEqual(regionalCounts(tastedEntries(1, 28, 51, 87)), [
-    { region: "europe", tasted: 2, total: 40, percent: 5 },
+    { region: "europe", tasted: 2, total: 39, percent: 5 },
     { region: "north-america", tasted: 2, total: 46, percent: 4 },
     { region: "japan", tasted: 2, total: 10, percent: 20 },
   ]);
@@ -274,7 +274,7 @@ test("unchecking the last regional flavour hides its bar even when its rating an
 test("completed regional bars use all available flavours and never exceed 100 percent", () => {
   const entries = tastedEntries(...catalogue.items.map((item) => item.id));
   assert.deepEqual(regionalCounts(entries), [
-    { region: "europe", tasted: 40, total: 40, percent: 100 },
+    { region: "europe", tasted: 39, total: 39, percent: 100 },
     { region: "north-america", tasted: 46, total: 46, percent: 100 },
     { region: "asia-oceania", tasted: 15, total: 15, percent: 100 },
     { region: "japan", tasted: 10, total: 10, percent: 100 },

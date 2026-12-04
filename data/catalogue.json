@@ -654,24 +654,6 @@
       ]
     },
     {
-      "id": 33,
-      "name": "Pesto",
-      "markets": [
-        "EU"
-      ],
-      "group": "Europe & UK",
-      "evidence": "Official",
-      "sourceUrl": "https://www.pringles.com/it/products.html",
-      "photos": [
-        {
-          "src": "assets/cans/33-extra-F.webp",
-          "creditUrl": "https://tormino.be/products/pringles-italian-style-pesto-6x-165-gr",
-          "originalUrl": "https://tormino.be/img/s/0841-3478-9439/files/Pringles-Italian-Style-Pesto-6x-165-gr_42b2b160-7449-4195-ae07-6e385cc8d374.png?v=1788624593&width=900&fit=t",
-          "label": "Can"
-        }
-      ]
-    },
-    {
       "id": 34,
       "name": "Nachos Original",
       "markets": [
@@ -803,7 +785,8 @@
       "id": 41,
       "name": "HOT Cheese & Chilli",
       "markets": [
-        "UK"
+        "UK",
+        "EU"
       ],
       "group": "Europe & UK",
       "evidence": "Official",
